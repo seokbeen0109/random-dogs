@@ -1192,3 +1192,7 @@
 [강아지 보기](https://random.dog/e28f88eb-2ec9-4c97-923b-835d4076d5ab.mp4)
 
 ---
+### 2026-11-30 05:01의 강아지 (비디오)
+[강아지 보기](https://random.dog/9efba242-fbba-4789-96a0-3b9c4a76cc17.mp4)
+
+---
