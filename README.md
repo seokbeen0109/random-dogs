@@ -1200,3 +1200,7 @@
 ![dog](https://random.dog/102f0d25-bd06-408c-b993-056c798469dc.jpg)
 
 ---
+### 2026-12-02 19:05의 강아지
+![dog](https://random.dog/09173a0b-5f07-4184-bf43-4cf71142ded8.gif)
+
+---
