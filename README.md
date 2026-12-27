@@ -1300,3 +1300,7 @@
 ![dog](https://random.dog/7733c91a-ec61-4c50-b423-443ef6fedf6e.jpg)
 
 ---
+### 2026-12-27 03:21의 강아지 (비디오)
+[강아지 보기](https://random.dog/8e707d1c-1d43-4ee4-b3cd-087e234e7968.mp4)
+
+---
